@@ -1,10 +1,12 @@
 # quantum-governance-testbed
 
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/quantum-governance-testbed/tree/5f5651bcdfd78f227246ffce0cddd92875495076) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
+
 **Preregistered experiments: can evidence from imperfect quantum hardware be trusted enough to cross an execution boundary?**
 
 Part of the Remnant Fieldworks — Coherent Inheritance Framework (CIF) / ExecutionProof program.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21937122.svg)](https://doi.org/10.5281/zenodo.21937122)
 
 Zenodo (latest, v1.0.0 — series complete): [10.5281/zenodo.21937122](https://doi.org/10.5281/zenodo.21937122)
@@ -245,4 +247,4 @@ SHA-256 records).
 
 ## License
 
-MIT © 2026 Remnant Fieldworks Inc.
+Earlier MIT permissions remain in force. The [license notice](LICENSE) distinguishes earlier releases from new RF-owned material.
